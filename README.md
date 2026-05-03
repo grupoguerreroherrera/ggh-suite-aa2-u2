@@ -6,3 +6,4 @@ Tecnológica del Oriente - 2026
 - Juan Felipe Guerrero Urueña
 - Martha Leonor Osorio Gómez  
 - Angélica Saraith Herrera Osorio
+# Postman collection ready for CI
